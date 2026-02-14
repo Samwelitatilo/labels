@@ -37,3 +37,16 @@ input, textarea, select {
   min-width: 300px;
   box-sizing: border-box;
 }
+input {
+  height: 2rem;
+}
+
+label {
+  font-weight: bold;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  flex-direction: column;
+  padding: 12px 6px;
+}
